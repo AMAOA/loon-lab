@@ -11,6 +11,17 @@
       "description": "仅处理开屏配置及 Tanx SDK，保留页面数据原样返回。",
       "url": "https://raw.githubusercontent.com/AMAOA/loon-lab/main/plugins/CoolApk-Splash-Fix.lpx",
       "minLoonBuild": 978
+    },
+    {
+      "id": "xianyu-httpdns-fix",
+      "name": "闲鱼 HTTPDNS 兼容补丁",
+      "version": "0.1.0",
+      "path": "plugins/Xianyu-HTTPDNS-Fix.lpx",
+      "category": "compatibility",
+      "status": "tested",
+      "description": "仅拦截闲鱼客户端特定 HTTPDNS 分发路径，配合已有闲鱼去广告插件恢复接口改写。",
+      "url": "https://raw.githubusercontent.com/AMAOA/loon-lab/main/plugins/Xianyu-HTTPDNS-Fix.lpx",
+      "requires": "需搭配已有闲鱼去广告插件"
     }
   ]
 }
