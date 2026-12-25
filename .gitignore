@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+.tools/
+*.har
+*.pcap
+*.pcapng
+*.lcf
+*.log
+.env
+*.pem
+*.p12
+*.key
+captures/
+private/

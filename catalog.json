@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "plugins": [
+    {
+      "id": "coolapk-splash-fix",
+      "name": "酷安开屏修复（精简版）",
+      "version": "0.1.0",
+      "path": "plugins/CoolApk-Splash-Fix.lpx",
+      "category": "ad-blocking",
+      "status": "stable",
+      "description": "仅处理开屏配置及 Tanx SDK，保留页面数据原样返回。",
+      "url": "https://raw.githubusercontent.com/AMAOA/loon-lab/main/plugins/CoolApk-Splash-Fix.lpx",
+      "minLoonBuild": 978
+    }
+  ]
+}

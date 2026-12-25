@@ -1,0 +1,36 @@
+{
+  "data": [
+    {
+      "entityId": 1,
+      "entityType": "card",
+      "extraDataArr": {
+        "SplashAd.Type": "synthetic_ad",
+        "--SplashAd.openType": "synthetic",
+        "SplashAd.Expires": 900,
+        "SplashAd.onResume": 1,
+        "Ad.TANX_APP_ID": "synthetic",
+        "Ad.TANX_APP_KEY": "synthetic",
+        "Ad.SPLASH_DOWNLOAD_POPUP": 1,
+        "Ad.SPLASH_RETRY_PERIOD": "60",
+        "Useful.Feature": true,
+        "Another.Setting": 17,
+        "Unrelated.Ad.Config": false
+      }
+    },
+    {
+      "entityId": 2,
+      "entities": [
+        {
+          "title": "普通功能"
+        }
+      ],
+      "extraDataArr": {
+        "flag": true
+      }
+    },
+    {
+      "entityId": 3,
+      "entityType": "card"
+    }
+  ]
+}
