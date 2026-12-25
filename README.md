@@ -7,8 +7,12 @@
 | 插件 | 说明 | 安装 |
 |---|---|---|
 | 酷安开屏修复（精简版） | 精确拦截 Tanx 配置请求，过滤开屏广告配置，保留数码、手机等频道的数据接口。 | [安装稳定版](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2FAMAOA%2Floon-lab%2Fmain%2Fplugins%2FCoolApk-Splash-Fix.lpx) · [固定 v0.1.0](https://raw.githubusercontent.com/AMAOA/loon-lab/v0.1.0/plugins/CoolApk-Splash-Fix.lpx) · [源码](plugins/CoolApk-Splash-Fix.lpx) |
+| 闲鱼 HTTPDNS 兼容补丁 | 针对闲鱼客户端的特定 HTTPDNS 分发路径，配合现有闲鱼去广告插件恢复识别；并非独立完整去广告插件。 | [安装稳定版](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2FAMAOA%2Floon-lab%2Fmain%2Fplugins%2FXianyu-HTTPDNS-Fix.lpx) · [固定 v0.2.0](https://raw.githubusercontent.com/AMAOA/loon-lab/v0.2.0/plugins/Xianyu-HTTPDNS-Fix.lpx) · [源码](plugins/Xianyu-HTTPDNS-Fix.lpx) |
 
 安装后开启所需的 MITM 和 Rewrite；请先禁用功能重叠的旧酷安插件，避免多个改写同时生效。该插件不包含通用信息流广告过滤；不保证所有版本、所有广告来源有效。Tanx 配置接口是共享广告 SDK 接口，可能影响使用该接口的其他 App。可单独关闭本插件回退。
+
+
+闲鱼补丁需要已有闲鱼去广告插件保持启用。它不包含第三方插件的代码，不改写登录、交易、订单、聊天、隐私或权限接口。由于阻断 HTTPDNS 分发可能产生 SDK 重试或增加延迟、耗电，遇到连接异常请先关闭此补丁回退。已在闲鱼 iOS 7.29.70 真机确认「我的」接口重新命中既有过滤，用户报告推荐卡片正常过滤；未对全部业务场景做验证。
 
 ## 结构
 
