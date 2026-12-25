@@ -1,6 +1,8 @@
 #!name = 酷安开屏修复（精简版）
 #!desc = 仅处理开屏配置及 Tanx SDK，保留所有页面数据接口原样返回。
 #!author = dot
+# 参考/对照：RuCu6、可莉的酷安去广告。LoonLab 独立实现，未移植原插件规则。
+# 来源：https://kelee.one/Tool/Loon/Lpx/CoolApk_remove_ads.lpx
 [Rewrite]
 ^https://sdk-config\.tanx\.com/requestConfigV2(?:\?.*)?$ reject
 response if ${url} ~= /^https:\/\/api\.coolapk\.com\/v6\/main\/init(?:\?|$)/i then response.json.jq(".data |= (if type == \"array\" then map(if (.extraDataArr | type) == \"object\" then .extraDataArr |= with_entries(select(.key | test(\"^(--)?SplashAd[.]|^Ad[.](TANX_|SPLASH_)\") | not)) else . end) else . end)")

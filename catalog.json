@@ -10,7 +10,18 @@
       "status": "stable",
       "description": "仅处理开屏配置及 Tanx SDK，保留页面数据原样返回。",
       "url": "https://raw.githubusercontent.com/AMAOA/loon-lab/main/plugins/CoolApk-Splash-Fix.lpx",
-      "minLoonBuild": 978
+      "minLoonBuild": 978,
+      "attribution": [
+        {
+          "title": "酷安去广告",
+          "authors": [
+            "RuCu6",
+            "可莉"
+          ],
+          "url": "https://kelee.one/Tool/Loon/Lpx/CoolApk_remove_ads.lpx",
+          "relationship": "diagnostic-reference"
+        }
+      ]
     },
     {
       "id": "xianyu-httpdns-fix",
@@ -21,7 +32,26 @@
       "status": "tested",
       "description": "仅拦截闲鱼客户端特定 HTTPDNS 分发路径，配合已有闲鱼去广告插件恢复接口改写。",
       "url": "https://raw.githubusercontent.com/AMAOA/loon-lab/main/plugins/Xianyu-HTTPDNS-Fix.lpx",
-      "requires": "需搭配已有闲鱼去广告插件"
+      "requires": "需搭配可莉闲鱼去广告及已验证的 HTTPDNS 拦截器",
+      "attribution": [
+        {
+          "title": "闲鱼去广告",
+          "authors": [
+            "可莉"
+          ],
+          "url": "https://kelee.one/Tool/Loon/Lpx/FleaMarket_remove_ads.lpx",
+          "relationship": "runtime-dependency"
+        },
+        {
+          "title": "HTTPDNS 拦截器",
+          "authors": [
+            "可莉",
+            "VirgilClyne"
+          ],
+          "url": "https://kelee.one/Tool/Loon/Lpx/Block_HTTPDNS.lpx",
+          "relationship": "verified-runtime-dependency"
+        }
+      ]
     }
   ]
 }
